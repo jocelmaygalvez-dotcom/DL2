@@ -1,0 +1,328 @@
+<div id="loadingOverlay" class="loading-overlay">
+    <div class="spinner"></div>
+    <p>Generating Lesson Plan...</p>
+</div>
+
+<header>
+    <div class="header-content">
+        <h1>
+            <i class="fa-solid fa-graduation-cap"></i>
+            AI DAILY LESSON PLAN GENERATOR
+        </h1>
+        <p>Badas National High School</p>
+        <small>Developed by NegzPoint05</small>
+    </div>
+</header>
+
+<div class="container">
+
+    <section class="card">
+        <h2>
+            <i class="fa-solid fa-school"></i>
+            School Information
+        </h2>
+        <div class="grid">
+            <div>
+                <label>School</label>
+                <input type="text" id="school" value="BADAS NATIONAL HIGH SCHOOL">
+            </div>
+            <div>
+                <label>Teacher</label>
+                <input type="text" id="teacher" value="JOCEL MAY G. BARDE">
+            </div>
+            <div>
+                <label>Grade Level</label>
+                <select id="gradeLevel">
+                    <option>11</option>
+                    <option selected>12</option>
+                </select>
+            </div>
+            <div>
+                <label>Learning Area</label>
+                <select id="subject">
+                    <option>Empowerment Technologies</option>
+                    <option>Oral Communication</option>
+                    <option>Media and Information Literacy</option>
+                    <option>Reading and Writing</option>
+                    <option>Practical Research 1</option>
+                    <option>Practical Research 2</option>
+                    <option>Entrepreneurship</option>
+                    <option>Inquiries, Investigations and Immersion</option>
+                    <option>Creative Writing</option>
+                    <option>Applied Economics</option>
+                    <option>Introduction to World Religions</option>
+                </select>
+            </div>
+            <div>
+                <label>Quarter</label>
+                <select id="quarter">
+                    <option>1st Quarter</option>
+                    <option>2nd Quarter</option>
+                    <option>3rd Quarter</option>
+                    <option>4th Quarter</option>
+                </select>
+            </div>
+            <div>
+                <label>Week</label>
+                <input type="number" id="week" value="1">
+            </div>
+            <div>
+                <label>Day</label>
+                <input type="number" id="day" value="6">
+            </div>
+            <div>
+                <label>Teaching Date</label>
+                <input type="date" id="date">
+            </div>
+        </div>
+    </section>
+
+    <section class="card">
+        <h2>
+            <i class="fa-solid fa-book-open"></i>
+            Lesson Information
+        </h2>
+        <label>Lesson Title</label>
+        <input type="text" id="lessonTitle">
+
+        <label>References</label>
+        <textarea id="references"></textarea>
+
+        <label>Learning Competency and Curriculum Standards</label>
+        <textarea id="competency"></textarea>
+
+        <label>Learning Objectives</label>
+        <textarea id="objectives"></textarea>
+
+        <label>Learner Context</label>
+        <textarea id="learnerContext"></textarea>
+    </section>
+
+    <section class="card">
+        <h2>
+            <i class="fa-solid fa-sliders"></i>
+            AI Generation Settings
+        </h2>
+        <div class="grid">
+            <div>
+                <label>Bloom's Taxonomy Level</label>
+                <select id="bloom">
+                    <option>Remembering</option>
+                    <option>Understanding</option>
+                    <option>Applying</option>
+                    <option>Analyzing</option>
+                    <option>Evaluating</option>
+                    <option>Creating</option>
+                </select>
+            </div>
+            <div>
+                <label>Difficulty Level</label>
+                <select id="difficulty">
+                    <option>Basic</option>
+                    <option>Intermediate</option>
+                    <option>Advanced</option>
+                </select>
+            </div>
+            <div>
+                <label>Learning Modality</label>
+                <select id="modality">
+                    <option>Face-to-Face</option>
+                    <option>Online Learning</option>
+                    <option>Blended Learning</option>
+                </select>
+            </div>
+            <div>
+                <label>Lesson Duration</label>
+                <select id="duration">
+                    <option>60 Minutes</option>
+                    <option>90 Minutes</option>
+                    <option>120 Minutes</option>
+                </select>
+            </div>
+        </div>
+    </section>
+
+    <section class="card">
+        <h2>
+            <i class="fa-solid fa-layer-group"></i>
+            5E Learning Experience Generator
+        </h2>
+        <div class="grid">
+            <div>
+                <label>Engage Strategy</label>
+                <select id="engageType">
+                    <option>Question Hook</option>
+                    <option>Picture Analysis</option>
+                    <option>Video Analysis</option>
+                    <option>Think Pair Share</option>
+                    <option>Case Scenario</option>
+                    <option>Poll Question</option>
+                </select>
+            </div>
+            <div>
+                <label>Explore Strategy</label>
+                <select id="exploreType">
+                    <option>Collaborative Activity</option>
+                    <option>Group Work</option>
+                    <option>Research Task</option>
+                    <option>Hands-on Activity</option>
+                    <option>Simulation</option>
+                </select>
+            </div>
+            <div>
+                <label>Explain Strategy</label>
+                <select id="explainType">
+                    <option>Picture-Based Processing</option>
+                    <option>Teacher Discussion</option>
+                    <option>Student Reporting</option>
+                    <option>Interactive Lecture</option>
+                </select>
+            </div>
+            <div>
+                <label>Elaborate Strategy</label>
+                <select id="elaborateType">
+                    <option>Project-Based Learning</option>
+                    <option>Digital Product Creation</option>
+                    <option>Case Analysis</option>
+                    <option>Real World Application</option>
+                </select>
+            </div>
+            <div>
+                <label>Evaluate Strategy</label>
+                <select id="evaluateType">
+                    <option>Quiz</option>
+                    <option>Exit Ticket</option>
+                    <option>Performance Task</option>
+                    <option>Presentation</option>
+                    <option>Portfolio</option>
+                </select>
+            </div>
+        </div>
+    </section>
+
+    <section class="card">
+        <h2>
+            <i class="fa-solid fa-square-check"></i>
+            Formative Assessment Generator
+        </h2>
+        <div class="assessment-grid">
+            <label><input type="checkbox" value="Observation"> Observation</label>
+            <label><input type="checkbox" value="Questioning"> Questioning</label>
+            <label><input type="checkbox" value="Exit Tickets"> Exit Tickets</label>
+            <label><input type="checkbox" value="Quizzes"> Quizzes</label>
+            <label><input type="checkbox" value="Self Assessment"> Self Assessment</label>
+            <label><input type="checkbox" value="Peer Assessment"> Peer Assessment</label>
+            <label><input type="checkbox" value="Graphic Organizers"> Graphic Organizers</label>
+            <label><input type="checkbox" value="Performance Tasks"> Performance Tasks</label>
+            <label><input type="checkbox" value="Discussion and Recitation"> Discussion and Recitation</label>
+            <label><input type="checkbox" value="Polls and Surveys"> Polls and Surveys</label>
+            <label><input type="checkbox" value="Journal Writing"> Journal Writing</label>
+            <label><input type="checkbox" value="One Minute Paper"> One Minute Paper</label>
+            <label><input type="checkbox" value="Concept Checks"> Concept Checks</label>
+            <label><input type="checkbox" value="Think Pair Share"> Think Pair Share</label>
+            <label><input type="checkbox" value="Portfolio Assessment"> Portfolio Assessment</label>
+        </div>
+    </section>
+
+    <section class="card">
+        <h2>
+            <i class="fa-solid fa-cubes"></i>
+            Learning Resources
+        </h2>
+        <div class="grid">
+            <div>
+                <label>Resource Type</label>
+                <select id="resourceType">
+                    <option>PowerPoint</option>
+                    <option>Worksheet</option>
+                    <option>Infographic</option>
+                    <option>Video</option>
+                    <option>Website</option>
+                    <option>Module</option>
+                </select>
+            </div>
+            <div>
+                <label>Technology Needed</label>
+                <input type="text" id="technology">
+            </div>
+        </div>
+    </section>
+
+    <section class="card">
+        <h2>
+            <i class="fa-solid fa-circle-nodes"></i>
+            Opportunities for Integration
+        </h2>
+        <textarea id="integration"></textarea>
+    </section>
+
+    <section class="card">
+        <h2>
+            <i class="fa-solid fa-arrow-right-long"></i>
+            Ways Forward
+        </h2>
+        <textarea id="waysForward"></textarea>
+    </section>
+
+    <section class="card">
+        <h2>
+            <i class="fa-solid fa-square-plus"></i>
+            Extended Learning Opportunities
+        </h2>
+        <textarea id="extendedLearning"></textarea>
+    </section>
+
+    <section class="card">
+        <h2>
+            <i class="fa-solid fa-pen-to-square"></i>
+            Reflection
+        </h2>
+        <textarea id="reflection"></textarea>
+    </section>
+
+    <section class="card">
+        <h2>
+            <i class="fa-solid fa-gears"></i>
+            Generate Lesson Plan
+        </h2>
+        <div class="button-group">
+            <button id="generateBtn" class="btn-primary">
+                <i class="fa-solid fa-wand-magic-sparkles"></i> Generate AI Lesson Plan
+            </button>
+            <button id="copyBtn">
+                <i class="fa-solid fa-copy"></i> Copy
+            </button>
+            <button id="downloadBtn">
+                <i class="fa-solid fa-download"></i> Download TXT
+            </button>
+            <button id="printBtn">
+                <i class="fa-solid fa-print"></i> Print
+            </button>
+            <button id="pdfBtn">
+                <i class="fa-solid fa-file-pdf"></i> Export PDF
+            </button>
+            <button id="wordBtn">
+                <i class="fa-solid fa-file-word"></i> Export Word
+            </button>
+            <button id="saveBtn">
+                <i class="fa-solid fa-floppy-disk"></i> Auto Save
+            </button>
+        </div>
+    </section>
+
+    <section class="card">
+        <h2>
+            <i class="fa-solid fa-file-lines"></i>
+            Generated Daily Lesson Plan
+        </h2>
+        <div id="output">Your AI-generated Daily Lesson Plan will appear here.</div>
+    </section>
+
+</div>
+
+<footer>
+    <p>© 2026 AI Senior High School Daily Lesson Plan Generator</p>
+    <p>Developed by NegzPoint05</p>
+</footer>
+
+<div id="toast" class="toast"></div>
